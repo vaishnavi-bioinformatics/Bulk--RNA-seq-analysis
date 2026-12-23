@@ -7,8 +7,9 @@ do
     /home/FastQC/fastqc ${i}_1p.fastq.gz ${i}_2p.fastq.gz
 
     # 2. HISAT2 Alignment
-    /home/hisat2/hisat2 \
-        -x /home/BIB/Databases/HumanGenome_HG37/hg19_NoChr_hisat2_index \
+    
+       /home/hisat2/hisat2 \
+        -x /home/HumanGenome_HG37/hg19_NoChr_hisat2_index \
         -1 ${i}_1p.fastq.gz \
         -2 ${i}_2p.fastq.gz \
         -S ${i}.sam 
